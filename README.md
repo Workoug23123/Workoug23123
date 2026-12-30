@@ -24,3 +24,22 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" height="28" alt="Rust">&#32;<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" height="28" alt="Swift">&#32;<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="28" alt="Python">&#32;<img src="https://img.shields.io/badge/Slint-2379F4?style=for-the-badge&logo=slint&logoColor=white" height="28" alt="Slint">&#32;<img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="macOS">&#32;<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" height="28" alt="Windows">&#32;<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="28" alt="Linux">&#32;<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" height="28" alt="GitHub Actions">
 </p>
+
+---
+
+### Статистика и достижения
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Workoug23123&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Workoug23123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=818cf8" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Workoug23123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Workoug23123&theme=tokyonight&hide_border=true&background=0d1117&ring=6366f1&fire=f59e0b&currStreakLabel=60a5fa" alt="GitHub Streak" />
+</div>
