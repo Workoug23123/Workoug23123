@@ -43,3 +43,11 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Workoug23123&theme=tokyonight&hide_border=true&background=0d1117&ring=6366f1&fire=f59e0b&currStreakLabel=60a5fa" alt="GitHub Streak" />
 </div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Workoug23123&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=93c5fd&line=6366f1&point=f59e0b" width="100%" alt="Activity Graph" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="Footer" />
+</div>
