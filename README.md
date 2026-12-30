@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:6366f1&height=195&section=header&text=Shuzrik2&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Systems%20%26%20Native%20Desktop&descAlignY=62&descSize=17" width="100%" alt="Shuzrik2" />
+  <img src="assets/header.svg" width="100%" alt="Shuzrik2 — Software Engineer" />
 </div>
 
 <div align="center">
@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Engineering-Systems%20%26%20Desktop-2563EB?style=flat" height="22" alt="Engineering">&#32;<img src="https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-111827?style=flat" height="22" alt="Platforms">&#32;<a href="https://github.com/Workoug23123?tab=followers"><img src="https://img.shields.io/github/followers/Workoug23123?style=flat&color=6366F1&label=followers" height="22" alt="Followers"></a>
+  <img src="https://img.shields.io/badge/Engineering-Systems%20%26%20Desktop-2563EB?style=flat" height="22" alt="Engineering">&#32;<img src="https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-111827?style=flat" height="22" alt="Platforms">&#32;<img src="https://img.shields.io/badge/Open%20Source-GPL%20%7C%20MIT-10B981?style=flat" height="22" alt="Open Source">
 </p>
 
 Разрабатываю **высокопроизводительные нативные приложения и системные инструменты** под macOS, Windows и Linux. Основной фокус — низкое потребление памяти, аппаратное ускорение графики (Metal, Skia, GPUI), чистая архитектура и отзывчивый интерфейс без лишних прослоек.
@@ -60,5 +60,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:1e3a8a,100:0f172a&height=95&section=footer" width="100%" alt="Footer" />
+  <img src="assets/footer.svg" width="100%" alt="Footer" />
 </div>
