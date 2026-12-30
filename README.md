@@ -1,43 +1,65 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:6366f1&height=200&section=header&text=Shuzrik2&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Fast%20Native%20Desktop%20Apps%20%C2%B7%20No%20Electron&descAlignY=62&descSize=18" width="100%" alt="Shuzrik2 Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:6366f1&height=210&section=header&text=Shuzrik2&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Native%20Desktop%20Apps%20%C2%B7%20Zero%20Electron&descAlignY=62&descSize=18" width="100%" alt="Shuzrik2" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/Workoug23123">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=640&lines=Fast+Native+Desktop+Apps+Without+Electron;Rust+%C2%B7+Slint+%C2%B7+Skia+%C2%B7+GPUI+%C2%B7+Swift;Low+RAM+%C2%B7+Hardware+Metal+%C2%B7+Lossless+FLAC" alt="Typing SVG" />
+  </a>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Native%20Desktop%20%26%20Performance-2563EB?style=flat" height="22" alt="Focus">&#32;<img src="https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-111827?style=flat" height="22" alt="Platforms">&#32;<a href="https://github.com/Workoug23123?tab=repositories"><img src="https://img.shields.io/github/followers/Workoug23123?style=flat&color=10B981&label=followers" height="22" alt="Followers"></a>
+  <a href="https://github.com/Workoug23123/YaShuz/releases/latest"><img src="https://img.shields.io/github/v/release/Workoug23123/YaShuz?style=flat&color=2563EB&label=YaShuz" height="22" alt="YaShuz Release"></a>&#32;<a href="https://github.com/Workoug23123/YaShuz/releases"><img src="https://img.shields.io/github/downloads/Workoug23123/YaShuz/total?style=flat&color=10B981&label=downloads" height="22" alt="YaShuz Downloads"></a>&#32;<a href="https://github.com/Workoug23123?tab=followers"><img src="https://img.shields.io/github/followers/Workoug23123?style=flat&color=6366F1&label=followers" height="22" alt="Followers"></a>
 </p>
 
-Привет! Я делаю **быстрые нативные десктопные приложения без Electron и Chromium** — с упором на низкое потребление памяти, плавный интерфейс (Metal / Skia / GPUI), чистый звук и глубокую интеграцию с macOS, Windows и Linux.
+Делаю **быстрые нативные десктопные клиенты без Electron и Chromium** — с фокусом на минимальный расход памяти, плавный GPU-рендеринг (Metal / Skia / GPUI), чистый звук и глубокую интеграцию с **macOS**, **Windows** и **Linux**.
 
 ---
 
 ### Избранные проекты
 
-| Проект | Описание | Стек | Статус |
-|---|---|---|---|
-| **[YaShuz](https://github.com/Workoug23123/YaShuz)** | Нативный клиент Яндекс Музыки: **FLAC Lossless 24-bit**, EBU R128, полноценный **пульт Яндекс Станции** (Glagol + mDNS + Ynison), 6 тем, Last.fm и Discord RPC | `Rust` `Slint` `Skia` | <a href="https://github.com/Workoug23123/YaShuz/releases/latest"><img src="https://img.shields.io/github/v/release/Workoug23123/YaShuz?style=flat&color=2563EB&label=" height="20" alt="YaShuz Release"></a>&#32;<a href="https://github.com/Workoug23123/YaShuz/stargazers"><img src="https://img.shields.io/github/stars/Workoug23123/YaShuz?style=flat&color=F59E0B&label=%E2%98%85" height="20" alt="YaShuz Stars"></a> |
-| **[Telegram-Loom](https://github.com/Workoug23123/Telegram-Loom)** | Оптимизированная и защищённая сборка **Telegram на движке Loom + GPUI** для Linux и Windows: обрезанный бандл (-90 МБ), харденинг, Streamer Mode и скин **Obsidian (WCAG AA)** | `Swift` `Rust` `GPUI` `Python` | <a href="https://github.com/Workoug23123/Telegram-Loom/stargazers"><img src="https://img.shields.io/github/stars/Workoug23123/Telegram-Loom?style=flat&color=F59E0B&label=%E2%98%85" height="20" alt="Telegram-Loom Stars"></a> |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Workoug23123/YaShuz"><b>YaShuz</b></a> — нативный клиент Яндекс Музыки на Rust
+      <br/><br/>
+      • <b>FLAC Lossless 24-bit</b>, сквозной <code>f32</code>-тракт и EBU R128<br/>
+      • <b>Пульт Яндекс Станции</b> (Glagol + mDNS + Ynison) с бесшовным возвратом звука<br/>
+      • Аппаратный <b>Metal</b> с лимитом GPU-кэша 24 МБ, 6 тем, Last.fm, Discord RPC<br/>
+      • Сборки: macOS (Apple Silicon &amp; Intel), Windows, Linux (<code>.deb</code> / <code>.rpm</code>)<br/><br/>
+      <a href="https://github.com/Workoug23123/YaShuz/releases/latest"><img src="https://img.shields.io/github/v/release/Workoug23123/YaShuz?style=flat&color=2563EB&label=release" height="20" alt="Release"></a>&#32;<a href="https://github.com/Workoug23123/YaShuz/stargazers"><img src="https://img.shields.io/github/stars/Workoug23123/YaShuz?style=flat&color=F59E0B&label=%E2%98%85" height="20" alt="Stars"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Workoug23123/Telegram-Loom"><b>Telegram-Loom</b></a> — клиент Telegram на движке Loom + GPUI
+      <br/><br/>
+      • Сборки для <b>Linux (Wayland/X11)</b> и <b>Windows (Direct3D/WGPU)</b><br/>
+      • Очистка релизного бандла <b>(-85–90 МБ)</b> и урезанные лимиты памяти GPUI<br/>
+      • Харденинг безопасности, <b>Streamer Mode</b>, отключение телеметрии и OTA<br/>
+      • Встроенный скин <b>Obsidian</b> (Format 2, 16 компонентов, WCAG AA 16/16)<br/><br/>
+      <img src="https://img.shields.io/badge/OS-Linux%20%7C%20Windows-2563EB?style=flat" height="20" alt="OS">&#32;<a href="https://github.com/Workoug23123/Telegram-Loom/stargazers"><img src="https://img.shields.io/github/stars/Workoug23123/Telegram-Loom?style=flat&color=F59E0B&label=%E2%98%85" height="20" alt="Stars"></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Технологии и инструменты
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" height="28" alt="Rust">&#32;<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" height="28" alt="Swift">&#32;<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="28" alt="Python">&#32;<img src="https://img.shields.io/badge/Slint-2379F4?style=for-the-badge&logo=slint&logoColor=white" height="28" alt="Slint">&#32;<img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" height="28" alt="macOS">&#32;<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" height="28" alt="Windows">&#32;<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="28" alt="Linux">&#32;<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" height="28" alt="GitHub Actions">
-</p>
-
----
-
-### Статистика и достижения
+### Стек и инструменты
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Workoug23123&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+  <img src="https://skillicons.dev/icons?i=rust,swift,py,cpp,apple,windows,linux,githubactions,git,vscode&theme=dark" alt="Tech Stack" />
 </div>
 
-<br/>
+---
+
+### Статистика GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Workoug23123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=818cf8" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Workoug23123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=60a5fa" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Workoug23123&theme=tokyonight" width="100%" alt="Profile Details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Workoug23123&theme=tokyonight" height="175" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Workoug23123&theme=tokyonight" height="175" alt="Most Commit Language" />
 </div>
 
 <div align="center">
