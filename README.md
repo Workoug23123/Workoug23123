@@ -10,11 +10,11 @@
   <img src="https://img.shields.io/badge/Engineering-Systems%20%26%20Desktop-2563EB?style=flat" height="22" alt="Engineering">&#32;<img src="https://img.shields.io/badge/Platforms-macOS%20%7C%20Windows%20%7C%20Linux-111827?style=flat" height="22" alt="Platforms">&#32;<img src="https://img.shields.io/badge/Open%20Source-GPL%20%7C%20MIT-10B981?style=flat" height="22" alt="Open Source">
 </p>
 
-Разрабатываю **высокопроизводительные нативные приложения и системные инструменты** под macOS, Windows и Linux. Основной фокус — низкое потребление памяти, аппаратное ускорение графики (Metal, Skia, GPUI), чистая архитектура и отзывчивый интерфейс без лишних прослоек.
+Разрабатываю **высокопроизводительные нативные приложения и системные инструменты** под macOS, Windows и Linux. Основной фокус — низкое потребление памяти, аппаратное ускорение графики (Metal, Skia), чистая архитектура и отзывчивый интерфейс без лишних прослоек.
 
 ---
 
-### Ключевые проекты
+### Ключевой проект
 
 #### [YaShuz](https://github.com/Workoug23123/YaShuz) — нативный клиент Яндекс Музыки на Rust
 <p>
@@ -24,15 +24,6 @@
 - **FLAC Lossless 24-bit**, сквозной `f32`-тракт, `rubato` и выравнивание громкости **EBU R128**.
 - **Пульт Яндекс Станции** (Glagol + mDNS + Ynison) с живым управлением и бесшовным возвратом звука.
 - Аппаратный **Metal** (лимит GPU-кэша 24 МБ), 6 тем, Last.fm, Discord RPC; сборки под macOS (Apple Silicon & Intel), Windows и Linux (`.deb` / `.rpm`).
-
-#### [Telegram-Loom](https://github.com/Workoug23123/Telegram-Loom) — клиент Telegram на движке Loom + GPUI
-<p>
-  <img src="https://img.shields.io/badge/OS-Linux%20%7C%20Windows-2563EB?style=flat" height="20" alt="OS">&#32;<a href="https://github.com/Workoug23123/Telegram-Loom/stargazers"><img src="https://img.shields.io/github/stars/Workoug23123/Telegram-Loom?style=flat&color=F59E0B&label=%E2%98%85" height="20" alt="Stars"></a>
-</p>
-
-- Кроссплатформенные сборки для **Linux (Wayland/X11)** и **Windows (Direct3D/WGPU)** с очисткой бандла **(-85–90 МБ)**.
-- Харденинг Release-сборок, тюнинг памяти GPUI, **Streamer Mode**, отключение телеметрии и OTA.
-- Встроенный скин **Obsidian** (Format 2, 16 компонентов, контраст WCAG AA 16/16).
 
 ---
 
